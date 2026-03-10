@@ -1,3 +1,8 @@
 spring:
   application:
     name: spring-boot-security
+
+  security:
+    user:
+      name: mithula
+      password: nithmali
